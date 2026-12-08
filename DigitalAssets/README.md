@@ -68,7 +68,7 @@ Out of scope: changes to on-chain standards or endorsement of any registry or ve
 - Six months from the first meeting (23 November 2026), with the review on 15 February 2027.
 - Chair: Eugene Zaid, in a personal capacity.
 - Co-chair: nominations sought from a VASP or Travel Rule solution provider so the obligation holder is in the room.
-- For decision on 21 December 2026: one nomination has been received, from outside those two groups. The group decides whether to change the line above or keep a seat for a business that carries the obligation.
+  - For decision on 21 December 2026: one nomination has been received; whether it meets the line above is for the group to decide on 21 December. The group decides whether to change the line above or keep a seat for a business that carries the obligation.
 - Members: OIDF members, identity providers and scheme operators, VASPs, registry or attestation operators, banks; AUSTRAC and Treasury invited as observers.
 - Consensus is recorded; disagreements are recorded with positions.
 
